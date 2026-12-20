@@ -11,8 +11,7 @@ const DATA = {
 
   heroCounts: [
     { value: '3', label: 'web projects' },
-    { value: '2', label: 'internships' },
-    { value: '4', label: 'MERN tools learning' },
+    { value: '3', label: 'internships' },
   ],
 
   about: {
@@ -25,24 +24,14 @@ const DATA = {
     stats: [
       { value: 'BCA', label: 'Degree completed' },
       { value: '3', label: 'Web projects built' },
-      { value: '2', label: 'Internships · MERN & Ethical Hacking' },
+      { value: '3', label: 'Internships · MERN, Ethical Hacking & Frontend' },
       { value: 'VP', label: 'Computer Applications Club' },
     ],
   },
 
-  /* visual: 'portfolio' | 'tour' | 'agency' | 'gauge' | 'heatmap' | 'outfit' (illustrated art), or add image: 'img/...'
+  /* visual: 'portfolio' | 'tour' | 'agency' | 'dashboard' | 'seats' | 'gauge' | 'heatmap' | 'outfit' (illustrated art), or add image: 'img/...'
      links: one or more buttons per project */
   projects: [
-    {
-      title: 'Personal Developer Portfolio', tag: 'HTML · CSS · JavaScript', visual: 'portfolio',
-      text: 'A personal portfolio designed and developed to present my profile, skills and selected web projects.',
-      tech: ['HTML', 'CSS', 'JavaScript'],
-      links: [
-        { label: 'Live demo', url: 'https://vishwasridhar.github.io/MernPortfolio/' },
-        { label: 'Source code', url: 'https://github.com/vishwasridhar/MernPortfolio' },
-      ],
-      color: '#1a1b1e',
-    },
     {
       title: 'Tour Booking Design', tag: 'Front-end · Personal project, 2026', visual: 'tour',
       text: 'A front-end tour-booking website concept with a clean, responsive layout.',
@@ -63,6 +52,16 @@ const DATA = {
       ],
       color: '#17181a',
     },
+    {
+      title: 'Harbour Lane Seat Picker', tag: 'React · Vite · Front-end', visual: 'seats',
+      text: 'A seat-selection app built in React with a theatre and a lecture-hall layout, a four-seat limit, a running ticket total, and loading, error and empty states.',
+      tech: ['React', 'JavaScript', 'CSS', 'Vite'],
+      links: [
+        { label: 'Live demo', url: 'https://harbour-lane-seat-picker-omega.vercel.app/' },
+        { label: 'Source code', url: 'https://github.com/vishwasridhar/Harbour-Lane-Seat-Picker.git' },
+      ],
+      color: '#191a1d',
+    },
   ],
 
   journey: [
@@ -82,8 +81,7 @@ const DATA = {
   scoreboard: [
     { brand: 'github', label: 'Projects', note: 'web projects built', value: 3, suffix: '' },
     { label: 'Front-end', note: 'core skills', value: 6, suffix: '' },
-    { brand: 'mongodb', label: 'MERN', note: 'technologies learning', value: 4, suffix: '' },
-    { label: 'Internships', note: 'MERN & ethical hacking', value: 2, suffix: '' },
+    { label: 'Internships', note: 'MERN, ethical hacking & frontend', value: 3, suffix: '' },
   ],
 
   // [title, issuer, brand icon key or a glyph]
@@ -92,6 +90,33 @@ const DATA = {
     ['Full-Stack Web Development Training', 'CourseInn Academy · ongoing', '💻'],
     ['Ethical Hacking Intern', 'St. Joseph’s College of Engineering', '🛡️'],
     ['MERN Stack Intern', 'Bigziel Technologies, Chennai', '🚀'],
+  ],
+
+  // Certificates & documents: the strip under "Learning & experience". Click one to open it.
+  // img = full-size picture shown in the viewer, thumb = small picture in the strip, pdf = original file (optional)
+  certificates: [
+    { title: 'Internship Offer Letter · Frontend Development Intern', issuer: 'CREARE MIND', date: 'Dec 2026', kind: 'Offer letter',
+      img: 'img/certificates/creare-mind-offer-letter.jpg', thumb: 'img/certificates/creare-mind-offer-letter-thumb.jpg' },
+    { title: 'Generative AI', issuer: 'Naan Mudhalvan · Google – SmartBridge', date: 'Dec 2026', kind: 'Certificate',
+      img: 'img/certificates/google-generative-ai.jpg', thumb: 'img/certificates/google-generative-ai-thumb.jpg', pdf: 'img/certificates/google-generative-ai.pdf' },
+    { title: 'System Admin with IT Service Management & AI Emphasis', issuer: 'Naan Mudhalvan · ServiceNow – SmartBridge', date: 'Nov 2025', kind: 'Certificate',
+      img: 'img/certificates/servicenow-system-admin.jpg', thumb: 'img/certificates/servicenow-system-admin-thumb.jpg', pdf: 'img/certificates/servicenow-system-admin.pdf' },
+    { title: 'Fundamentals of Web Development', issuer: 'Naan Mudhalvan · Edunet Foundation (IBM SkillsBuild)', date: 'Oct 2025', kind: 'Certificate',
+      img: 'img/certificates/edunet-web-development.jpg', thumb: 'img/certificates/edunet-web-development-thumb.jpg', pdf: 'img/certificates/edunet-web-development.pdf' },
+    { title: 'Foundation of Coding with Python', issuer: 'Naan Mudhalvan · Infosys Springboard', date: 'Oct 2025', kind: 'Certificate',
+      img: 'img/certificates/infosys-coding-python.jpg', thumb: 'img/certificates/infosys-coding-python-thumb.jpg', pdf: 'img/certificates/infosys-coding-python.pdf' },
+    { title: 'Course Completion · Computer Applications (2023–2026)', issuer: 'Apollo Arts & Science College', date: '2026', kind: 'Degree',
+      img: 'img/certificates/apollo-course-completion.jpg', thumb: 'img/certificates/apollo-course-completion-thumb.jpg', pdf: 'img/certificates/apollo-course-completion.pdf' },
+    { title: 'Ethical Hacking Internship', issuer: "St. Joseph's College of Engineering · Certificate of Appreciation", date: 'May 2024', kind: 'Internship',
+      img: 'img/certificates/stjoseph-ethical-hacking.jpg', thumb: 'img/certificates/stjoseph-ethical-hacking-thumb.jpg' },
+    { title: 'Data Science & Machine Learning Internship Program', issuer: 'Edureka · certificate of attendance', date: 'May 2025', kind: 'Certificate',
+      img: 'img/certificates/edureka-data-science.jpg', thumb: 'img/certificates/edureka-data-science-thumb.jpg', pdf: 'img/certificates/edureka-data-science.pdf' },
+    { title: 'English Language Communication', issuer: 'Naan Mudhalvan · Cambridge', date: 'Oct 2024', kind: 'Certificate',
+      img: 'img/certificates/cambridge-english.jpg', thumb: 'img/certificates/cambridge-english-thumb.jpg', pdf: 'img/certificates/cambridge-english.pdf' },
+    { title: 'Object Oriented Programming using Python', issuer: 'Infosys Springboard', date: 'Sep 2024', kind: 'Certificate',
+      img: 'img/certificates/infosys-oop-python.jpg', thumb: 'img/certificates/infosys-oop-python-thumb.jpg', pdf: 'img/certificates/infosys-oop-python.pdf' },
+    { title: 'Diploma in Electronics Mastery', issuer: 'Chitti · LMES', date: 'Diploma', kind: 'Diploma',
+      img: 'img/certificates/chitti-electronics.jpg', thumb: 'img/certificates/chitti-electronics-thumb.jpg', pdf: 'img/certificates/chitti-electronics.pdf' },
   ],
 
   // [glyph, title, org, text]
@@ -173,6 +198,25 @@ function art(kind, cells) {
       <div class="art-ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" class="bg"/><circle cx="50" cy="50" r="40" class="fg" pathLength="100"/></svg><b>82</b><span>risk</span></div>
     </div>`;
   }
+  if (kind === 'dashboard') {
+    const bars = [46, 72, 58, 90, 66, 80, 52, 94];
+    return `<div class="art art-dash">
+      <div class="art-panel">
+        <div class="kpis"><i></i><i></i><i></i></div>
+        <div class="bars">${bars.map((h, k) => `<i style="--h:${h}%;--k:${k}"></i>`).join('')}</div>
+      </div>
+      <div class="art-pill">● local database</div>
+    </div>`;
+  }
+  if (kind === 'seats') {
+    const taken = new Set([3, 4, 11, 12, 13, 22, 27, 28, 36, 41]);
+    const picked = new Set([24, 25, 33]);
+    const seats = Array.from({ length: 50 }, (_, n) => `<i class="${picked.has(n) ? 's' : taken.has(n) ? 'x' : ''}"></i>`).join('');
+    return `<div class="art art-seats">
+      <div class="art-panel"><i class="stage"></i><div class="seat-grid">${seats}</div></div>
+      <span class="art-chat me">✦ 3 seats held</span>
+    </div>`;
+  }
   if (kind === 'heatmap') {
     const v = Array.from({ length: 48 }, (_, i) => (Math.sin(i * 1.3) + Math.cos(i * 0.7) + 2) / 4);
     return `<div class="art art-heat">
@@ -236,16 +280,6 @@ function render() {
       <span class="ach-org">${esc(a.org)}</span>
       <p>${esc(a.text)}</p>
     </article>`).join('');
-
-  $('#cert-wall').innerHTML = DATA.certifications.map(([t, by, brand], i) => `
-    <figure class="cert-frame" style="--r:${[-2, 1.5, -1, 2][i % 4]}deg">
-      <span class="cert-border">
-        <span class="cert-logo">${BRANDS[brand] ? brandSVG(brand, 30) : `<span style="font-size:26px;line-height:1">${esc(brand)}</span>`}</span>
-        <b>${esc(t)}</b>
-        <span class="cert-by">${esc(by)}</span>
-        <span class="cert-seal">✓</span>
-      </span>
-    </figure>`).join('');
 
   $('#nums').innerHTML = DATA.scoreboard.map((s) => `
     <div class="num-cell">
@@ -551,10 +585,89 @@ function initAchievements() {
   gsap.from('.ach-card', { y: 50, rotate: (i) => (i % 2 ? 4 : -4), opacity: 0, stagger: 0.1, duration: 0.9, ease: 'back.out(1.6)', scrollTrigger: { trigger: '.ach-grid', start: 'top 85%' } });
 }
 
+/* ═════════ Certificates strip: endless left-to-right marquee + click-to-open viewer ═════════ */
+function initCertStrip() {
+  const host = $('#cert-marquee');
+  const box = $('#lightbox');
+  const list = DATA.certificates || [];
+  if (!host || !list.length) return;
+
+  const card = (c, i, copy) => `
+    <button type="button" class="cert-card" data-i="${i}" ${copy ? 'tabindex="-1" aria-hidden="true"' : ''} aria-label="Open: ${esc(c.title)}">
+      <span class="cc-thumb"><img src="${esc(c.thumb)}" alt="" ${i < 4 && !copy ? '' : 'loading="lazy"'} decoding="async" draggable="false"></span>
+      <span class="cc-tag">${esc(c.kind)}</span>
+      <b class="cc-title">${esc(c.title)}</b>
+      <span class="cc-by">${esc(c.issuer)} · ${esc(c.date)}</span>
+    </button>`;
+  // two identical sets side by side: the track slides by exactly one set, then restarts invisibly
+  host.innerHTML = `<div class="cert-track">${list.map((c, i) => card(c, i, false)).join('')}${list.map((c, i) => card(c, i, true)).join('')}</div>`;
+  const track = $('.cert-track', host);
+  const setSpeed = () => track.style.setProperty('--dur', Math.max(20, track.scrollWidth / 2 / 55).toFixed(1) + 's'); // ~55px per second
+  setSpeed();
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(setSpeed, 150); });
+
+  /* viewer */
+  if (!box) return;
+  const img = $('.lb-img', box), title = $('.lb-title', box), meta = $('.lb-meta', box), count = $('.lb-count', box), pdf = $('.lb-pdf', box);
+  let cur = 0, opener = null, hideTimer = 0;
+  const show = (i) => {
+    cur = (i + list.length) % list.length;
+    const c = list[cur];
+    img.src = c.img; img.alt = c.title;
+    title.textContent = c.title;
+    meta.textContent = `${c.issuer} · ${c.date}`;
+    count.textContent = `${cur + 1} / ${list.length}`;
+    if (c.pdf) { pdf.href = c.pdf; pdf.hidden = false; } else pdf.hidden = true;
+    [cur + 1, cur - 1].forEach((n) => { const p = new Image(); p.src = list[(n + list.length) % list.length].img; }); // warm the neighbours
+  };
+  const open = (i, from) => {
+    clearTimeout(hideTimer);
+    opener = from || null;
+    show(i);
+    box.hidden = false;
+    requestAnimationFrame(() => box.classList.add('open'));
+    document.documentElement.classList.add('lb-open');
+    lenis?.stop();
+    $('.lb-close', box).focus({ preventScroll: true });
+  };
+  const close = () => {
+    box.classList.remove('open');
+    document.documentElement.classList.remove('lb-open');
+    lenis?.start();
+    hideTimer = setTimeout(() => { box.hidden = true; img.removeAttribute('src'); }, 300);
+    opener?.focus?.({ preventScroll: true });
+  };
+  host.addEventListener('click', (e) => {
+    const b = e.target.closest('.cert-card');
+    if (b) open(+b.dataset.i, b.getAttribute('aria-hidden') ? null : b);
+  });
+  $('.lb-close', box).addEventListener('click', close);
+  $('.lb-prev', box).addEventListener('click', () => show(cur - 1));
+  $('.lb-next', box).addEventListener('click', () => show(cur + 1));
+  box.addEventListener('click', (e) => { if (e.target === box || e.target.classList.contains('lb-fig')) close(); });
+  addEventListener('keydown', (e) => {
+    if (box.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(cur - 1);
+    else if (e.key === 'ArrowRight') show(cur + 1);
+    else if (e.key === 'Tab') { // keep keyboard focus inside the viewer
+      const f = $$('button, a[href]', box).filter((n) => !n.hidden && n.offsetParent !== null);
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  let sx = 0, sy = 0; // swipe left / right on phones
+  box.addEventListener('touchstart', (e) => { sx = e.changedTouches[0].clientX; sy = e.changedTouches[0].clientY; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) show(cur + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+}
+
 function initMilestones() {
   $$('#milestones .squiggle path').forEach((p) =>
     gsap.to(p, { strokeDashoffset: 0, duration: 1.2, ease: 'power2.inOut', scrollTrigger: { trigger: p, start: 'top 85%' } }));
-  gsap.from('.cert-frame', { y: 50, rotate: (i) => (i % 2 ? 8 : -8), opacity: 0, stagger: 0.06, duration: 0.9, ease: 'back.out(1.6)', scrollTrigger: { trigger: '.ms-wall', start: 'top 85%' } });
 
   // stats: fade up, digits roll into place, a metallic line draws underneath
   const tl = gsap.timeline({ scrollTrigger: { trigger: '.nums', start: 'top 82%' } });
@@ -632,7 +745,7 @@ function applyTheme(theme, save) {
 function initPauseOffscreen() {
   if (!('IntersectionObserver' in window)) return;
   const io = new IntersectionObserver((entries) => entries.forEach((e) => e.target.classList.toggle('is-paused', !e.isIntersecting)), { rootMargin: '120px 0px' });
-  $$('.hero, .wk-card, .ct-card, .sk-board, .num-cell, .btn, .ct-mail button, .foot button, .theme-toggle, .nav-burger, .pill, .jr-card, .ach-card, .sk-card, .sk-tile, .chips span, .ab-stat, .cert-border, .polaroid-logo, .art-dark').forEach((el) => io.observe(el));
+  $$('.hero, .wk-card, .cert-marquee, .ct-card, .sk-board, .num-cell, .btn, .ct-mail button, .foot button, .theme-toggle, .nav-burger, .pill, .jr-card, .ach-card, .sk-card, .sk-tile, .chips span, .ab-stat, .cert-border, .polaroid-logo, .art-dark').forEach((el) => io.observe(el));
 }
 function initTheme() {
   applyTheme(isLight() ? 'light' : 'dark', false);
@@ -865,6 +978,7 @@ function boot() {
   safe(initTheme);
   safe(initMetalHeadings);
   safe(initPauseOffscreen);
+  safe(initCertStrip);
   startScroll();
   initNav();
   initHero();

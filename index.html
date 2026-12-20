@@ -266,13 +266,11 @@
           />
         </svg>
         <div class="wrap">
-          <div class="sec-head center">
-            <span class="pill">Milestones</span>
-            <h2 class="h2">
-              Learning &amp; <span class="hl">experience</span>
-            </h2>
+          <div class="cert-strip-head">
+            <h3 class="strip-title">Certificates <span>&amp;</span> documents</h3>
+            <p class="hand sec-note">tap any certificate to open it ↓</p>
           </div>
-          <div class="ms-wall" id="cert-wall"></div>
+          <div class="cert-marquee" id="cert-marquee" aria-label="My certificates, scrolling slowly from left to right. Tap one to open it."></div>
 
           <div class="sec-head center ms-nums-head">
             <h2 class="h2">By the <span class="hl">numbers</span></h2>
@@ -315,15 +313,15 @@
                 open.
               </p>
               <div class="ct-mail">
-                <a id="ct-email" href="mailto:mohanaviswa2005@gmail.com"
-                  >mohanaviswa2005@gmail.com</a
+                <a id="ct-email" href="mailto:mohanavishwa2910@gmail.com"
+                  >mohanavishwa2910@gmail.com</a
                 >
                 <button id="copy-email">Copy</button>
               </div>
               <div class="ct-links">
                 <a
                   class="btn btn-white"
-                  href="mailto:mohanaviswa2005@gmail.com?subject=Hi%20Vishwa!"
+                  href="mailto:mohanavishwa2910@gmail.com?subject=Hi%20Vishwa!"
                   >Send an email ✉</a
                 >
                 <a
@@ -359,6 +357,24 @@
         </div>
       </section>
     </main>
+
+    <!-- Certificate viewer (opens when a certificate is clicked) -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Certificate viewer">
+      <button class="lb-close" type="button" aria-label="Close viewer">×</button>
+      <button class="lb-nav lb-prev" type="button" aria-label="Previous certificate">‹</button>
+      <figure class="lb-fig">
+        <img class="lb-img" alt="" decoding="async" />
+        <figcaption>
+          <b class="lb-title"></b>
+          <span class="lb-meta"></span>
+          <span class="lb-actions">
+            <a class="btn btn-sm btn-line lb-pdf" target="_blank" rel="noreferrer">Open PDF ↗</a>
+            <span class="lb-count"></span>
+          </span>
+        </figcaption>
+      </figure>
+      <button class="lb-nav lb-next" type="button" aria-label="Next certificate">›</button>
+    </div>
 
     <!-- Libraries (animation + smooth scroll) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
